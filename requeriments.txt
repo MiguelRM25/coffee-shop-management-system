@@ -1,3 +1,5 @@
 customtkinter
 pillow
 mysql-connector-python
+CTkMessagebox
+fpdf2
